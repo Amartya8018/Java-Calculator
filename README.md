@@ -1,34 +1,75 @@
-# Java Calculator Assignment
-This is a replica of a scientific calculator app, made using the Java programming language along with the Swing and AWT library as part of the end of semester assignment.  
+# Scientific Calculator
 
-**Note:** This is a fork of the original group project with my own updates made after the deadline. The original project can be found here: [Java-Calculator](https://github.com/shady-mungai/Java-Calculator).
+A feature-rich scientific calculator application built using Java Swing and AWT for GUI development.
 
-## Guidlines Provided:
-- [x] Functioning Elementary operations
-- [x] Working Constants (e.g. 𝑃𝑖 and 𝑒)
-- [x] Functioning Trigonometric operations (sin, cos, tan, sinh, cosh, tanh)
-- [x] Working Logs and Powers
-- [x] Working Inverse, Factorial, Roots and Modulo
-- [x] GUI Look and Feel
-- [x] Exception Handling
-- [x] Demonstration of Abstraction (Interfaces & Abstract Classes), inheritence, polymorphism, and encapsulation
+## Features
 
-The project was aimed to look similar to the following UI as per instructions:
-![UI.png](images/UI.png)
+- **Basic Operations**: Addition, Subtraction, Multiplication, Division
+- **Scientific Functions**: 
+  - Trigonometric: sin, cos, tan, asin, acos, atan
+  - Logarithmic: log, ln
+  - Exponential: x², x³, √x, ∛x
+  - Constants: π, e
+- **Memory Operations**: M+, MR, MC
+- **Additional Features**: 
+  - Clear and Backspace functionality
+  - Decimal point support
+  - Error handling for invalid operations
 
-The final app looks like this:
-![Final.png](images/Final.png)
+## Technologies Used
 
-**Note:** The above was run in GNOME Linux with custom themeing set to change the window title bar buttons and positions. Do not expect it to look the exact same on your machine/system.
+- **Language**: Java
+- **GUI Framework**: Swing & AWT
+- **Concepts**: Event Handling, OOP, ActionListener
+
+## How to Run
+
+### Prerequisites
+- Java JDK 8 or higher installed
+
+### Compilation and Execution
+
+1. Clone the repository:
+git clone https://github.com/Amartya8018/Java-Calculator.git
+cd Java-Calculator
 
 
-## Notes
-- **Important:** This project will only run with Java 21 and above due to it's dependence on the ArrayList functions like `getLast()`.
-- Nth roots are represented by `n√y`, for example the **forth** of **16** is given by `4√16 -> 2`.
-- If multiplying by a root, for example **5** times the square root of **4** would have to be written as `5x2√4` rather than `5√4` as the later would evaluate to the fifth root of 4.
-- **For MacOS** the button colors will not render due to Java and OpenGL being deprecated on Mac OSX and above, but the functions should work the same.
+2. Compile the project:
+javac -d bin -sourcepath src src/Calculator.java
 
-## Extra Features:
-- History buffer, allows you to go back and see previous expressions.
-- Shift button to show inverse operations.
-- Hides scientific input buttons when window is resized to a smaller width automatically.
+
+3. Run the application:
+java -cp bin Calculator
+
+
+## Project Structure
+
+Java-Calculator/
+├── src/
+│ ├── Calculator.java (Main entry point)
+│ ├── frontend/ (GUI components)
+│ └── backend/ (Calculation logic)
+└── README.md
+
+
+## Learning Outcomes
+
+Through this project, I gained hands-on experience with:
+- Java Swing components (JFrame, JPanel, JButton, JTextField)
+- Layout managers (GridLayout, BorderLayout)
+- Event-driven programming with ActionListener
+- GUI design and user experience principles
+- Mathematical operations using Java's Math class
+
+## Future Enhancements
+
+- Dark mode toggle
+- Calculation history panel
+- Keyboard input support
+- Unit conversion features
+
+## Author
+
+Amartya Anurag Sahoo  
+Computer Science Student  
+GitHub: [@Amartya8018](https://github.com/Amartya8018)
